@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Hähnch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hahnchstyle.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="mrhahnchhome.html">
+            <img class="logo-mark" src="mr-hahnch-logo.png" alt="Logo">
+            <img class="logo-wordmark" src="mr-hahnch.png" alt="Mr. Hähnch">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="mrhahnchhome.html">Home</a></li>
+                <li><a href="mrhahnchmenu.html">Menu</a></li>
+                <li><a href="mrhanchabout.html">About Us</a></li>
+                <li><a href="mrhahnchcontact.html">Contact</a></li>
+            </ul>
+            <div class="btns">
+                <button class="btn" type="button"><a href="mrhahnchmenu.html">ORDER NOW</a></button>
+            </div>
+        </div>
+    </nav>
+    <h1 class="h1intro">Contact Us</h1>
+    <h3 class="h3intro">Seriously, if you ever need anything.</h3>
+    <br>
+    <main class="hero">
+    <img src="contact-us.png" alt="Featured image" class="center-img">
+    </main>
+    <br>
+    <hr>
+    <h1 class="h1intro">Hit Us Up</h1>
+    <h3 class="h3intro">Got a question about the menu, a massive order for the whole crew, <br> or just want to tell us our secret sauce changed your life? <br> We’re all ears (and probably frying something while we read it). <br>
+
+Drop us a line, slide into our DMs, or swing by and say hey. <br> Whether it’s feedback, catering, or a late-night emergency craving, <br> Mr. Hähnch <span style="color: rgb(252, 57, 57);">doesn’t</span> leave you on read.</h3>
+<br>
+<hr>
+<br>
+<form id="contact-form" class="contact-form">
+    <input type="text" placeholder="Your name" required>
+    <input type="email" placeholder="Your email" required>
+    <textarea rows="5" placeholder="Write your quacking here..." required></textarea>
+    <button type="submit" class="btn">Submit</button>
+</form>
+
+<script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert("Message sent! Mr. Hähnch will quack you back soon.");
+        this.reset();
+    });
+</script>
+    <main class="hero">
+    <img src="mr-hahnch-logo.png" width="200px">
+    <h4>©2026 Copyright Reserved. <br> Made by: Uliks Fetahu</h4>
+    </main>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.nav-menu');
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

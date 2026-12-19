@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: rgb(26, 26, 26);
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+.center-img {
+    max-width: 100%;     
+    width: 1000px;        
+    height: auto;        
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    display: block;
+}
+
+.h1intro {
+    font-size: 40px;
+    text-align: center;
+}
+
+.h3intro {
+    font-size: 20px;
+    text-align: center;
+}
+
+a {
+   text-decoration: none;
+   color: black;
+}
+
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border: 1px solid rgb(60, 60, 60);
+    background: rgb(18, 18, 18);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+nav {
+    width: 100%;
+    padding: 0.25rem clamp(1rem, 5%, 3rem);
+    background: rgb(185, 47, 47);
+    border-bottom: 1px solid rgb(41, 41, 41);
+    backdrop-filter: blur(15px);
+    margin-bottom: 1.5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    flex-shrink: 0;
+    height: 100px;
+}
+
+.logo-mark {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-wordmark {
+    width: 400px;
+    height: auto;
+    display: block;
+    margin-left: -40px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 2vw, 2rem);
+}
+
+.nav-links li a {
+    position: relative;
+    font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+    font-weight: 300;
+    text-decoration: none;
+    color: white;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: white;
+    text-shadow: 0 0 10px white;
+}
+
+.menu-grid {
+   display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem 5%;
+    overflow-x: auto;
+}
+
+.menu-card {
+    background: rgb(18, 18, 18);
+    border: 1px solid rgb(45, 45, 45);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, border-color 0.25s;
+    flex: 0 0 300px;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    border-color: rgb(185, 47, 47);
+}
+
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.card-body h3 {
+    font-size: 1.2rem;
+    color: white;
+}
+
+.card-desc {
+    font-size: 0.9rem;
+    color: rgb(180, 180, 180);
+    line-height: 1.4;
+}
+
+.card-body label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+    color: rgb(210, 210, 210);
+}
+
+.card-body select {
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid rgb(60, 60, 60);
+    background: rgb(28, 28, 28);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    outline: none;
+}
+
+.card-body select:focus {
+    border-color: rgb(185, 47, 47);
+}
+
+.extras {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    color: rgb(210, 210, 210);
+}
+
+.extras label {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.extras input[type="checkbox"] {
+    accent-color: rgb(185, 47, 47);
+    width: 16px;
+    height: 16px;
+}
+
+.card-footer {
+    margin-top: 0.5rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid rgb(45, 45, 45);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+}
+
+.btns {
+    display: flex;
+}
+
+.btn {
+    padding: 0.45rem 1.4rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    background: white;
+    color: rgb(14, 14, 14);
+    box-shadow: 0 0 15px white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: "Poppins", sans-serif;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: white;
+    box-shadow: 0 0 25px white;
+    transform: scale(1.05);
+}
+
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: white;
+    margin: 0 auto;
+}
+
+
+@media (max-width: 1100px) {
+    .logo-wordmark {
+        width: 200px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .logo {
+        height: auto;
+    }
+
+    .logo-mark {
+        width: 72px;
+        height: 72px;
+    }
+
+    .logo-wordmark {
+        width: 160px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1.25rem 5% 1.5rem;
+        background: rgb(185, 47, 47);
+        border-bottom: 1px solid rgb(41, 41, 41);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.25rem;
+    }
+
+    .nav-menu.is-open {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.9rem;
+    }
+
+    .nav-links li a {
+        font-size: 1.05rem;
+    }
+
+    .btns .btn {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 420px) {
+    .logo-wordmark {
+        display: none;
+    }
+}

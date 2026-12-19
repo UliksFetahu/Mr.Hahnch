@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Hähnch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hahnchstyle.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="mrhahnchhome.html">
+            <img class="logo-mark" src="mr-hahnch-logo.png" alt="Logo">
+            <img class="logo-wordmark" src="mr-hahnch.png" alt="Mr. Hähnch">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="mrhahnchhome.html">Home</a></li>
+                <li><a href="mrhahnchmenu.html">Menu</a></li>
+                <li><a href="mrhanchabout.html">About Us</a></li>
+                <li><a href="mrhahnchcontact.html">Contact</a></li>
+            </ul>
+            <div class="btns">
+                <button class="btn" type="button"><a href="mrhahnchhome.html">GO BACK</a></button>
+            </div>
+        </div>
+    </nav>
+    <h1 class="h1intro">Our Spiciest Menu Yet</h1>
+    <h3 class="h3intro">Makes your eyes wide open.</h3>
+    <br>
+   <section class="menu-grid">
+    <div class="menu-card" data-base-price="3.50">
+        <img src="burger.png" alt="Crispy Chicken Box" class="card-img">
+        <div class="card-body">
+            <h3>Starter Pack</h3>
+            <p class="card-desc">Golden fried chicken strips with fresh veggies and house dip.</p>
+
+            <label>
+                Size:
+                <select class="option-size">
+                    <option value="0">Regular</option>
+                    <option value="2.50">Large (+€2.50)</option>
+                    <option value="5.00">Thicc(Mega) (+€5.00)</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.00"> No Veggies (+€0.00)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€3.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+    <div class="menu-card" data-base-price="1.50">
+        <img src="fries.png" alt="Crispy Golden Fries" class="card-img">
+        <div class="card-body">
+            <h3>Crispy Golden Fries</h3>
+            <p class="card-desc">Golden fries with salt added and house dip.</p>
+
+            <label>
+                Size:
+                <select class="option-size">
+                    <option value="0">Regular</option>
+                    <option value="2.50">Large (+€2.50)</option>
+                    <option value="5.00">Thicc(Mega) (+€5.00)</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.50"> Extra Sauce On Top (+€0.50)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€1.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+    <div class="menu-card" data-base-price="2.50">
+        <img src="chicken-wings.png" alt="Spicy Chicken Wings" class="card-img">
+        <div class="card-body">
+            <h3>Spicy Chicken Wings</h3>
+            <p class="card-desc">Spicy Chicken Wings seasoned and house dip.</p>
+
+            <label>
+                Amount:
+                <select class="option-size">
+                    <option value="0">4</option>
+                    <option value="2.50">6</option>
+                    <option value="5.00">12</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.50"> Extra Sauce On Top (+€0.50)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€2.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+</section>
+<br>
+<hr>
+<br>
+<h1 class="h1intro">Our Flaming Offers</h1>
+<h3 class="h3intro">Down Below.</h3>
+<br>
+   <section class="menu-grid">
+    <div class="menu-card" data-base-price="3.50">
+        <img src="starterpack.png" alt="Starter Pack" class="card-img">
+        <div class="card-body">
+            <h3>Starter Pack</h3>
+            <p class="card-desc">Golden fried chicken strips with fries, drink and house dip.</p>
+
+            <label>
+                Size:
+                <select class="option-size">
+                    <option value="0">Regular</option>
+                    <option value="2.50">Large (+€2.50)</option>
+                    <option value="5.00">Thicc(Mega) (+€5.00)</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.00"> No Veggies (+€0.00)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€3.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+    <div class="menu-card" data-base-price="7.50">
+        <img src="just-getting-started.png" alt="Just Getting Started Pack" class="card-img">
+        <div class="card-body">
+            <h3>Just Getting Started Pack</h3>
+            <p class="card-desc">Golden fried chicken strips with fries, wings, drinks and house dip.</p>
+
+            <label>
+                Size:
+                <select class="option-size">
+                    <option value="0">Regular</option>
+                    <option value="2.50">Large (+€2.50)</option>
+                    <option value="5.00">Thicc(Mega) (+€5.00)</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.50"> Extra Sauce On Top (+€0.50)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€7.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+    <div class="menu-card" data-base-price="12.50">
+        <img src="elite-pack.png" alt="Elite Pack" class="card-img">
+        <div class="card-body">
+            <h3>Elite Pack</h3>
+            <p class="card-desc">Golden fried chicken strips with fries, wings, drinks and house dip.</p>
+
+            <label>
+               Size:
+                <select class="option-size">
+                    <option value="0">Regular</option>
+                    <option value="2.50">Large (+€2.50)</option>
+                    <option value="5.00">Thicc(Mega) (+€5.00)</option>
+                </select>
+            </label>
+            <label>
+                Spice Level:
+                <select class="option-spice">
+                    <option>Mild</option>
+                    <option>Spicy</option>
+                    <option>My Tongue Burns!!!</option>
+                </select>
+            </label>
+
+            <div class="extras">
+                <span>Extras:</span>
+                <label><input type="checkbox" value="0.50"> Extra Sauce On Top (+€0.50)</label>
+                <label><input type="checkbox" value="1.50"> Extra Cheese (+€1.50)</label>
+                <label><input type="checkbox" value="2.00"> Drink (+€2.00 because of taxes)</label>
+            </div>
+
+            <div class="card-footer">
+                <span class="price">€12.50</span>
+                <button type="button" class="btn order-btn">Order</button>
+            </div>
+        </div>
+</section>
+
+<script>
+    document.querySelectorAll('.menu-card').forEach(card => {
+        const basePrice = parseFloat(card.dataset.basePrice);
+        const sizeSelect = card.querySelector('.option-size');
+        const extras = card.querySelectorAll('.extras input[type="checkbox"]');
+        const priceEl = card.querySelector('.price');
+        const orderBtn = card.querySelector('.order-btn');
+
+        function updatePrice() {
+            let total = basePrice + parseFloat(sizeSelect.value);
+            extras.forEach(cb => {
+                if (cb.checked) total += parseFloat(cb.value);
+            });
+            priceEl.textContent = `€${total.toFixed(2)}`;
+        }
+
+        sizeSelect.addEventListener('change', updatePrice);
+        extras.forEach(cb => cb.addEventListener('change', updatePrice));
+
+        orderBtn.addEventListener('click', () => {
+            const name = card.querySelector('h3').textContent;
+            const size = sizeSelect.options[sizeSelect.selectedIndex].text;
+            const spice = card.querySelector('.option-spice').value;
+            alert(`Added to order: ${name} (${size}, ${spice}) - ${priceEl.textContent}`);
+        });
+    });
+</script>
+    <main class="hero">
+    <img src="mr-hahnch-logo.png" width="200px">
+    <h4>©2026 Copyright Reserved. <br> Made by: Uliks Fetahu</h4>
+    </main>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.nav-menu');
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Hähnch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hahnchstyle.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="mrhahnchhome.html">
+            <img class="logo-mark" src="mr-hahnch-logo.png" alt="Logo">
+            <img class="logo-wordmark" src="mr-hahnch.png" alt="Mr. Hähnch">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="mrhahnchhome.html">Home</a></li>
+                <li><a href="mrhahnchmenu.html">Menu</a></li>
+                <li><a href="mrhanchabout.html">About Us</a></li>
+                <li><a href="mrhahnchcontact.html">Contact</a></li>
+            </ul>
+            <div class="btns">
+                <button class="btn" type="button"><a href="mrhahnchmenu.html">ORDER NOW</a></button>
+            </div>
+        </div>
+    </nav>
+    <h1 class="h1intro">About Us</h1>
+    <h3 class="h3intro">The legacy of how we started.</h3>
+    <br>
+    <main class="hero">
+    <img src="about-us.png" alt="Featured image" class="center-img">
+    </main>
+    <br>
+    <hr>
+    <h1 class="h1intro">Who is Mr. Hähnch?</h1>
+    <h3 class="h3intro">Born from a late-night craving and an obsession with the perfect crunch, Mr. Hähnch started with one simple mission: no soggy fries, no dry chicken, and zero boring bites.
+<br>
+What began as a kitchen experiment with bold spices, secret house-made sauces, and way too many taste tests quickly turned into the go-to spot for anyone who takes their fried chicken seriously. <br> Every order is made fresh, served hot, and packed with the kind of flavor that makes you forget to check your phone. <br>
+
+Whether you're grabbing a quick lunch, fueling a late-night gaming session, or feeding the whole crew, <br> Mr. Hähnch has your back. <br> <br> <span style="color: rgb(255, 54, 54);">Crispy. Loud. Unapologetically good.</span></h3>
+    <main class="hero">
+    <img src="mr-hahnch-logo.png" width="200px">
+    <h4>©2026 Copyright Reserved. <br> Made by: Uliks Fetahu</h4>
+    </main>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.nav-menu');
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

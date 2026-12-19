@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Hähnch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hahnchstyle.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="mrhahnchhome.html">
+            <img class="logo-mark" src="mr-hahnch-logo.png" alt="Logo">
+            <img class="logo-wordmark" src="mr-hahnch.png" alt="Mr. Hähnch">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="mrhahnchhome.html">Home</a></li>
+                <li><a href="mrhahnchmenu.html">Menu</a></li>
+                <li><a href="mrhanchabout.html">About Us</a></li>
+                <li><a href="mrhahnchcontact.html">Contact</a></li>
+            </ul>
+            <div class="btns">
+                <button class="btn" type="button"><a href="mrhahnchmenu.html">ORDER NOW</a></button>
+            </div>
+        </div>
+    </nav>
+    <main class="hero">
+    <img src="mrthumb1.png" alt="Featured image" class="center-img">
+    </main>
+    <h1 class="h1intro">Hungry for Spicy Chicken?</h1>
+    <h3 class="h3intro">You found the right place.</h3>
+    <br>
+    <main class="hero">
+    <img src="mr-hahnch-logo.png" width="200px">
+    <h4>©2026 Copyright Reserved. <br> Made by: Uliks Fetahu</h4>
+    </main>
+    <hr>
+    <h1 class="h1intro">Let's give you a head start.</h1>
+    <h3 class="h3intro">Here are our flaming offers.</h3>
+    <br>
+    <main class="hero">
+        <img src="starterpack.png" class="center-img">
+    </main>
+    <br>
+    <main class="hero">
+        <img src="just-getting-started.png" class="center-img">
+    </main>
+    <br>
+       <main class="hero">
+        <img src="elite-pack.png" class="center-img">
+    </main>
+    <br>
+    <hr>
+    <h1 class="h1intro">Now that we've caught your eye...</h1>
+    <main class="hero">
+    <button class="btn"><a href="mrhahnchmenu.html">ORDER NOW</a></button>
+    </main>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.nav-menu');
+        toggle.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>
